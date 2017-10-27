@@ -4,7 +4,7 @@ Vous pouvez utiliser kettu au lieu du client Web d'origine pour administrer à d
 
 ### Utilisation de variables d'environnement
 
-Si vous essayez simplement de sortir, il est recommandé de définir la variable d'environnement TRANSMISSION_WEB_HOME sur le chemin racine de ce client Web. Ensuite, il suffit d'ouvrir l'emplacement sur le serveur Web de transmission (par exemple, localhost: 9091) et cela fonctionnera.
+Si vous essayez simplement de sortir, il est recommandé de définir la variable d'environnement TRANSMISSION_WEB_HOME sur le chemin racine de ce client Web. Ensuite, il suffit d'ouvrir l'emplacement sur le serveur Web de transmission (par exemple, localhost:9091) et cela fonctionnera.
 
 ### Installation manuelle
 
@@ -20,4 +20,4 @@ Dans les nightlies pré-v2.0 sur le mac, vous pouvez simplement déposer kettu �
 
 ## Configuration
 
-kettu prend en charge la sélection facile d'un emplacement prédéfini pour télécharger vos torrents. Placez les emplacements dans le config/location.jsfichier de configuration. Voir config/locations.js.examplepour un exemple.
+kettu prend en charge la sélection facile d'un emplacement prédéfini pour télécharger vos torrents. Placez les emplacements dans le config/location.jsfichier de configuration. Voir config/locations.js.example pour un exemple.
